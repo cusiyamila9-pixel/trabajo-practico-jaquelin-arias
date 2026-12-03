@@ -1,0 +1,89 @@
+img{
+    height: 190px;
+    width: 190px;
+    border-radius: 20px;
+    object-fit:cover; 
+}
+.titulo{
+    color: rgb(244, 111, 169);
+}
+.jiji{
+    display: flex;
+    justify-content: center;
+}
+
+.header{
+    color: rgb(244, 111, 169);
+}
+
+ body{
+    background-color: rgb(255, 195, 220);
+    color:   rgb(244, 111, 169);
+ }
+
+ .titulo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+  
+ .productos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .uñas{
+ display: flex;
+    flex-wrap: wrap;
+    gap: 90px;
+ }
+
+
+ .nosotros{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .principal{
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ #inicio{
+    height: 300px;
+    width: 500px;
+ }
+ .contacto{
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ 
+ }
+
+ footer{
+   color:  rgb(244, 111, 169);;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   
+
+ }
+ main{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   
+ }
+
+ #maincontacto{
+    display: flex;
+    flex-direction: column;
+}
